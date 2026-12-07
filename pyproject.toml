@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "costo-obra"
+version = "0.1.0"
+description = "Costeo abierto para remodelaciones pequeñas en Latinoamérica"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Juan David Cárdenas" }]
+
+[project.scripts]
+costo-obra = "costo_obra.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["costo_obra*"]
