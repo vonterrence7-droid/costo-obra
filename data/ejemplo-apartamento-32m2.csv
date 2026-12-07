@@ -1,0 +1,59 @@
+categoria,descripcion,cantidad,unidad,precio_unitario_cop,total_cop
+A — Demolición y escombros,Demolición muro ladrillo,5.4,m²,35000,190000
+A — Demolición y escombros,Retiro de escombros,2,m³,130000,260000
+A — Demolición y escombros,Resane de bordes (pañete + estuco),1,glb,150000,150000
+B — Piso SPC,"SPC suministro, tono madera",32,m²,80000,2560000
+B — Piso SPC,Instalación SPC,28.6,m²,30000,860000
+B — Piso SPC,Nivelación piso autonivelante (se confirma en visita; si el piso está a nivel se descuenta),28.6,m²,25000,715000
+B — Piso SPC,Perfiles y transiciones,3,und,45000,135000
+C — Cielo raso drywall,"Cielo raso drywall todo costo (estructura, placa, masilla, estuco y pintura techo)",32.41,m²,85000,2755000
+C — Cielo raso drywall,Dilataciones con iluminación (detalle + panel LED + punto eléctrico c/u),5,und,350000,1750000
+D — Guardaescobas y puertas,Guardaescobas blanco mate,34,ml,29000,990000
+D — Guardaescobas y puertas,"Puertas planas color SPC + manija negra mate (hoja, marco, instalación)",2,und,770000,1540000
+D — Guardaescobas y puertas,"Puerta corrediza invisible cuarto de ropas, efecto madera (hoja + riel + instalación)",1,und,1000000,1000000
+E — Cocina,Muebles bajos RH melamina,4.0,ml,950000,3800000
+E — Cocina,Muebles altos RH melamina,4.0,ml,550000,2200000
+E — Cocina,Torres altas: escobero + torre alacena,2,und,1150000,2300000
+E — Cocina,Base isla,1.3,ml,950000,1235000
+E — Cocina,"Accesorios internos (cubiertero, platero, condimentero, basurero)",1,glb,900000,900000
+E — Cocina,Repisa efecto cristal iluminada,1,glb,480000,480000
+E — Cocina,"Piedra sinterizada mate con vetas, instalada (mesones + isla + salpicadero + cascada)",8,m²,950000,7600000
+E — Cocina,Estufa en vidrio 4 quemadores,1,und,850000,850000
+E — Cocina,Campana oculta,1,und,450000,450000
+E — Cocina,Lavaplatos negro inteligente,1,und,950000,950000
+E — Cocina,"Grifería lavaplatos negra mate, monocontrol",1,und,630000,630000
+E — Cocina,Instalación gas + puntos hidráulicos cocina,1,glb,430000,430000
+F — Cuarto de ropas,"Porcelanato mate blanco con vetas, material",12,m²,85000,1020000
+F — Cuarto de ropas,Instalación enchape,10.9,m²,35000,380000
+F — Cuarto de ropas,"Pegante, boquilla y fragua",1,glb,110000,110000
+F — Cuarto de ropas,Mueble superior RH almacenamiento,1,glb,550000,550000
+F — Cuarto de ropas,Mueble inferior RH + lavadero,1,glb,950000,950000
+F — Cuarto de ropas,Grifería negra mate,1,und,150000,150000
+F — Cuarto de ropas,Punto hidráulico lavadero,1,glb,180000,180000
+G — Baño,"Porcelanato mate blanco con vetas, material",11,m²,85000,935000
+G — Baño,Instalación enchape cabina + piso,9.6,m²,35000,340000
+G — Baño,"Pegante, boquilla y fragua",1,glb,100000,100000
+G — Baño,Nicho horizontal para jabones con iluminación,1,glb,550000,550000
+G — Baño,"Ducha lluvia desde techo, negra mate (cabezal + brazo + mezclador)",1,und,850000,850000
+G — Baño,Punto de agua ducha desde techo + instalación,1,glb,250000,250000
+G — Baño,Espejo minimalista con borde LED + instalación,1,und,360000,360000
+G — Baño,Lavamanos blanco mate bajo mesón,1,und,280000,280000
+G — Baño,Mueble vanity 1.45 × 0.65 × 0.40 RH + mesón cuarzo blanco,1,glb,1200000,1200000
+G — Baño,"Grifería lavamanos negra mate, monocontrol",1,und,445000,445000
+G — Baño,Sanitario ahorrador 4.8 L,1,und,750000,750000
+G — Baño,Instalación sanitario + desagües y sifones,1,glb,270000,270000
+H — Centro de entretenimiento,"Panel TV 55"" RH",1,glb,650000,650000
+H — Centro de entretenimiento,Mueble sencillo RH,1.8,ml,750000,1350000
+I — Closet alcoba principal,"Closet 2 servicios + 1 puerta efecto cristal iluminada, RH + vitrina cristal",5.61,m²,850000,4770000
+J — Instalaciones eléctricas,Puntos eléctricos nuevos / reubicados,14,und,95000,1330000
+J — Instalaciones eléctricas,Circuito dedicado cocina (breaker + cableado),1,glb,450000,450000
+K — Generales de obra,"Protección zonas comunes, ascensor y puerta de seguridad",1,glb,350000,350000
+K — Generales de obra,Aseo final y entrega,1,glb,300000,300000
+K — Generales de obra,Ajustes hidrosanitarios menores y pruebas,1,glb,300000,300000
+
+Costo directo,,,,,53900000
+Dirección de obra / supervisión (3%),,,,,1617000
+AIU 18% (Adm. 8% + Imprev. 3% + Util. 7%),,,,,9702000
+Subtotal,,,,,65219000
+IVA 19% sobre AIU,,,,,1843380
+TOTAL,,,,,67062380
