@@ -30,7 +30,7 @@ desglosado e IVA calculado como se calcula en obra. Este proyecto es eso.
 Requisitos: Python 3.10 o superior. Sin dependencias externas.
 
 ```bash
-git clone https://github.com/[CONFIRM: tu-usuario]/costo-obra.git
+git clone https://github.com/vonterrence7-droid/costo-obra.git
 cd costo-obra
 python -m costo_obra example
 ```
